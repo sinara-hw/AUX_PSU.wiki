@@ -1,6 +1,6 @@
 # AUX PSU
 
-AUX_PSU is an extension module (EEM) that provides 3 adjustable DC voltage rails
+AUX_PSU is an extension module (EEM) that provides 3 adjustable DC voltage rails.
 
 Design files (schematics, PCB layouts, BOMs) can be found at [AUX_PSU/Releases](https://github.com/sinara-hw/AUX_PSU/releases).
 
