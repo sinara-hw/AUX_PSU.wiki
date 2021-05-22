@@ -46,3 +46,7 @@ Convenient pigtails are available for ~$10. Shielded versions also available for
 
 Overcurrent LED for each rail
 Thermal protection LED
+
+### 3D render
+![](https://user-images.githubusercontent.com/4325054/119229458-76b33f80-bb18-11eb-8686-bc8dce2387a3.png)
+![](https://user-images.githubusercontent.com/4325054/119230203-8b450700-bb1b-11eb-9bf9-f5ac9e4b82af.png)
