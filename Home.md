@@ -18,11 +18,11 @@ AUX_PSU is a simple 3U, 4HP card capable of producing common low-current DC volt
 
 ### Outputs
 
-Voltage rail 1 - selectable between 3.3, 4, 5 and 6V - 1A
-Voltage rail 2 - selectable between 5, 9, 12, 15, 18 V - 500mA
-Voltage rail 3 - selectable between -5, -9, -12, -15, -18 V - 500mA
+Voltage rail 1 - selectable between 3.3, 5, 6, 9, 12, 15, 18 and adjustable - 600mA
+Voltage rail 2 - selectable between 1.8, 2.5, 3.3, 4, 5, 6, 9, 12 - 800mA
+Voltage rail 3 - selectable between -3.3, -5, -6, -9, -12, -15, -18 and adjustable - 600mA
 
-Rotary switches to select voltage on each rail independently. With a hex switch we can have 16 voltages per rail but a few obvious ones are listed above.
+Eight position rotary switches to select voltage on each rail independently.
 
 Rails generated using SMPS followed by LDO.
 
@@ -32,13 +32,13 @@ Load and line regulation: < 0.01% + 2 mV
 Ripple and Noise (20 Hz to 20 MHz): < 350 μVrms, < 1.5 mVpp
 Temperature coefficient per C: < 0.02% + 1 mV
 Output Drift: Less than 0.1% + 5 mV
-Transient response time: < 50 μsec following a change in output current from full load to half load for output to recover within: 15 mV
+Transient response time: < 50 μsec following a change in output current from full load to half load for output to recover within 15 mV
 
-Overcurrent indicated by LED. Rail would continue to operate (with no promises on spec) until thermal limit exceeded. At which point thermal protection LED would come on and board would shut down.
+Overcurrent indicated by LED. Rail would continue to operate (with no promises on spec) until the thermal limit exceeded. At which point thermal protection LED would come on and the board would shut down.
 
 ### Connectors
 
-M8-4 - A compact 4-pin connector - could fit 4/5 on panel.
+M8-4 - A compact 4-pin connector - could fit 3 on panel.
 
 Convenient pigtails are available for ~$10. Shielded versions also available for $20.
 
