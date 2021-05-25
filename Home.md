@@ -41,7 +41,7 @@ Convenient pigtails are available for ~$10. Shielded versions also available for
 
 ### Indicators
 
-Overcurrent LED for each rail  Rail continue to operate with no promises on spec.  Set to 580mA on 600mA rails and 773mA on 800mA rail.
+Overcurrent LED for each rail.  Set to 580mA on 600mA rails and 773mA on 800mA rail.  Supply continues to operate until 600mA/800mA reached and then regulator shuts down.
 
 Thermal protection LED.  Shuts board down.
 
