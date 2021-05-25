@@ -28,10 +28,10 @@ Rails generated using SMPS followed by LDO.
 
 Specs in line with typical decent bench PSU. Example spec taken from Keysight E3630A as a guide:
 
-Load and line regulation: < 0.01% + 2 mV
-Ripple and Noise (20 Hz to 20 MHz): < 350 μVrms, < 1.5 mVpp
-Temperature coefficient per C: < 0.02% + 1 mV
-Output Drift: Less than 0.1% + 5 mV
+Load and line regulation: < 0.01% + 2 mV  
+Ripple and Noise (20 Hz to 20 MHz): < 350 μVrms, < 1.5 mVpp  
+Temperature coefficient per C: < 0.02% + 1 mV  
+Output Drift: Less than 0.1% + 5 mV  
 Transient response time: < 50 μsec following a change in output current from full load to half load for output to recover within 15 mV
 
 Overcurrent indicated by LED. Rail would continue to operate (with no promises on spec) until the thermal limit exceeded. At which point thermal protection LED would come on and the board would shut down.
@@ -44,7 +44,7 @@ Convenient pigtails are available for ~$10. Shielded versions also available for
 
 ### Indicators
 
-Overcurrent LED for each rail
+Overcurrent LED for each rail  
 Thermal protection LED
 
 ### 3D render
