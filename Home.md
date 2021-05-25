@@ -18,9 +18,9 @@ AUX_PSU is a simple 3U, 4HP card capable of producing common low-current DC volt
 
 ### Outputs
 
-Voltage rail 1 - selectable between 3.3, 5, 6, 9, 12, 15, 18 and adjustable - 600mA
-Voltage rail 2 - selectable between 1.8, 2.5, 3.3, 4, 5, 6, 9, 12 - 800mA
-Voltage rail 3 - selectable between -3.3, -5, -6, -9, -12, -15, -18 and adjustable - 600mA
+Voltage rail 1 - selectable between 3.3, 5, 6, 9, 12, 15, 18 and adjustable - 600mA  
+Voltage rail 2 - selectable between 1.8, 2.5, 3.3, 4, 5, 6, 9, 12 - 800mA  
+Voltage rail 3 - selectable between -3.3, -5, -6, -9, -12, -15, -18 and adjustable - 600mA  
 
 Eight position rotary switches to select voltage on each rail independently.
 
